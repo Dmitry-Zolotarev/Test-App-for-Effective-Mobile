@@ -1,0 +1,12 @@
+<resources>
+    <string name="search_hint">Поиск курсов...</string>
+    <string name="sort_label">По дате добавления ↓↑</string>
+    <string name="favorites_title">Избранное</string>
+    <string name="favorites_empty">У вас пока нет избранных курсов</string>
+    <string name="profile_logout">Выйти</string>
+    <string name="details_button">Подробнее →</string>
+    <string name="filter_not_available">Фильтры скоро будут доступны</string>
+    <string name="added_to_favorites">Добавлено в избранное</string>
+    <string name="removed_from_favorites">Удалено из избранного</string>
+    <string name="course_selected">Выбран курс: %s</string>
+</resources>

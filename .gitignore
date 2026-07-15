@@ -1,0 +1,86 @@
+# Gradle
+.gradle/
+**/build/
+
+# Local configuration
+local.properties
+
+# IDE
+.idea/
+*.iml
+
+# Kotlin
+.kotlin/
+
+# Android Studio navigation editor temp files
+.navigation/
+
+# Android Studio captures
+captures/
+
+# Generated files
+.externalNativeBuild/
+.cxx/
+
+# Signing keys
+*.jks
+*.keystore
+key.properties
+
+# Google Services (если не хотите хранить в репозитории)
+# google-services.json
+
+# Firebase Crashlytics
+com_crashlytics_export_strings.xml
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IntelliJ
+out/
+
+# NDK
+obj/
+
+# Maven local metadata
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Kotlin compiler
+*.kotlin_module
+
+# Generated APK/AAB
+*.apk
+*.ap_
+*.aab
+
+# Profiling
+*.hprof
+
+# KSP
+**/build/generated/ksp/
+
+# KAPT
+**/build/generated/source/kapt/
+**/build/tmp/kapt3/
+
+# Test reports
+**/test-results/
+**/reports/
+
+# Android lint
+lint/intermediates/
+lint/generated/
+lint/tmp/
+lint/reports/
+
+# Mac
+.AppleDouble
+.LSOverride
